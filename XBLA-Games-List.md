@@ -8,8 +8,8 @@
 
 
 - [Alien Sky](https://github.com/Cxbx-Reloaded/game-compatibility/issues/134#issuecomment-338493592)
-- AstroPop
-- Atomaders
+- [AstroPop](https://github.com/Cxbx-Reloaded/game-compatibility/issues/134#issuecomment-338493592)
+- [Atomaders](https://github.com/Cxbx-Reloaded/game-compatibility/issues/134#issuecomment-338493592)
 - Bankshot Billiards
 - [Bejeweled](https://github.com/Cxbx-Reloaded/game-compatibility/issues/135)
 - [Bookworm](https://github.com/Cxbx-Reloaded/game-compatibility/issues/134)
@@ -36,5 +36,6 @@
 - Zuma
 
 
-Games that have their own issues: 10.
-Games that still don't have their own issues: 17 remaining.
+
+Games that have their own issues: 12 (5 games still need their own issues).
+Games that still don't have their own issues: 15 remaining.
