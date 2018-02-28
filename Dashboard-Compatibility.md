@@ -1,5 +1,6 @@
 ## Official MS Dashboards
 Currently, 4920 is the recommended revision to use on Cxbx-Reloaded.
+
 | Revision  | LTCG | Compatibility |
 | ------------- | ------------- | ------------- |
 | 3944  | No  | Unverified |
