@@ -2,10 +2,10 @@
 | Revision  | LTCG | Compatibility |
 | ------------- | ------------- | ------------- |
 | 3944  | No  | Unverified |
-| 4034  | No  | Unverified |
+| 4034  | No  | Partially working |
 | 4817  | No  | Unverified |
 | 4847  | No  | Unverified |
-| 4920  | No  | Unverified |
+| 4920  | No  | Working (Recommended) |
 | 5659  | Yes  | Unsupported |
 | 5849  | Yes  | Unsupported |
 | 5960  | Yes  | Unsupported |
