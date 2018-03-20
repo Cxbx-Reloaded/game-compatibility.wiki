@@ -3,7 +3,7 @@ Currently, 4920 is the recommended revision to use on Cxbx-Reloaded.
 
 | Revision  | LTCG | Compatibility |
 | ------------- | ------------- | ------------- |
-| 3944  | No  | Unverified |
+| 3944  | No  | [Partially working](https://github.com/Cxbx-Reloaded/game-compatibility/issues/702) |
 | 4034  | No  | Partially working |
 | 4817  | No  | Unverified |
 | 4847  | No  | Unverified |
