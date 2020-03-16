@@ -1,4 +1,4 @@
-# **[Moved here](../../projects/3)**
+# **[Moved here](https://github.com/Cxbx-Reloaded/game-compatibility/projects/3)**
 
 ### Official MS Dashboards
 Currently, 4920 is the recommended revision to use on Cxbx-Reloaded.
