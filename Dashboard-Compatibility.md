@@ -1,1 +1,0 @@
-# **[Moved here.](https://github.com/Cxbx-Reloaded/game-compatibility/projects/3)**
